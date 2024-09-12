@@ -8,12 +8,12 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 
 # Tut 1 — Sept. 5
 
-[Sept. 5 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(11-12).ipynb)
+[Sept. 5 (11-12)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept5(11-12).ipynb)
 
-[Sept. 5 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(12-1).ipynb)
+[Sept. 5 (12-1)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept5(12-1).ipynb)
 
 # Tut 2 — Sept. 12
 
-[Sept. 12 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(11-12).ipynb)
+[Sept. 12 (11-12)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept12(11-12).ipynb)
 
-[Sept. 12 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(12-1).ipynb)
+[Sept. 12 (12-1)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept12(12-1).ipynb)
