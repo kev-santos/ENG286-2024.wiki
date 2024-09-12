@@ -1,0 +1,19 @@
+Click a link below to access the notes for that week/tutorial time.
+
+After clicking a link, to download the notebook, click the circled icon:
+![](https://github.com/kev-santos/ENG286/blob/main/download_github_files.png)
+
+To upload the notebook to Jupyter and play around with it, navigate to Jupyterhub and click the "upload" button, then choose the notebook file.
+![](https://github.com/kev-santos/ENG286/blob/main/uploading_to_jupyter.png)
+
+# Tut 1 — Sept. 5
+
+[Week 1 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(11-12).ipynb)
+
+[Week 1 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Week%201%20TUT%20(12-1).ipynb)
+
+# Tut 2 — Sept. 12
+
+[Week 2 (11-12)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(11-12).ipynb)
+
+[Week 2 (12-1)](https://github.com/kev-santos/ENG286/blob/main/Tut%202%20(12-1).ipynb)
