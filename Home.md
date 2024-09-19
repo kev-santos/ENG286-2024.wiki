@@ -17,3 +17,6 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 [Sept. 12 (11-12)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept12(11-12).ipynb)
 
 [Sept. 12 (12-1)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept12(12-1).ipynb)
+
+# Tut 3 – Sept. 19
+[Sept. 19 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept19(blank).ipynb)
