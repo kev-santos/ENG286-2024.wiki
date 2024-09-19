@@ -20,3 +20,7 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 
 # Tut 3 – Sept. 19
 [Sept. 19 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept19(blank).ipynb)
+
+[Sept. 19 (11-12)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept19(11-12).ipynb)
+
+[Sept. 19 (12-1)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept19(12-1).ipynb)
