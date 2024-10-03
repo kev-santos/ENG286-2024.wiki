@@ -27,3 +27,6 @@ To upload the notebook to Jupyter and play around with it, navigate to Jupyterhu
 
 # Tut 4 — Sept. 26
 [Sept. 26 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Sept26(blank).ipynb)
+
+# Tut 5 — Oct. 3
+[Oct. 3 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct3(blank).ipynb)
