@@ -36,3 +36,8 @@ Contains some midterm review!:
 [Oct. 3 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct3(blank).ipynb)
 
 [Oct. 3 (answers)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct3(answers).ipynb)
+
+In order to run the final example, you need the text file containing the poem. You can find the text file here:
+
+[Poem file](https://github.com/kev-santos/ENG286-2024/blob/main/song_of_myself.txt)
+
