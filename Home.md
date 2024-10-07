@@ -41,3 +41,5 @@ In order to run the final example, you need the text file containing the poem. Y
 
 [Poem file](https://github.com/kev-santos/ENG286-2024/blob/main/song_of_myself.txt)
 
+Download the text file, then upload it to Jupyterhub (as you did with the tutorial notebooks). Then the final example should be able to run.
+
