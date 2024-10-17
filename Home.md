@@ -43,3 +43,9 @@ In order to run the final example, you need the text file containing the poem. Y
 
 Download the text file, then upload it to Jupyterhub (as you did with the tutorial notebooks). Then the final example should be able to run.
 
+# Oct. 17
+
+If you want to work through these examples, you need the seattle_checkouts.csv file. You can upload this notebook to your Week 7 Lab folder to be able to do this.
+
+[Oct. 17 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct17(blank).ipynb)
+
