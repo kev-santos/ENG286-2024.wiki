@@ -49,3 +49,11 @@ If you want to work through these examples, you need the seattle_checkouts.csv f
 
 [Oct. 17 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct17(blank).ipynb)
 
+[Oct. 17 (answers)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct17(answers).ipynb)
+
+# Oct. 24
+
+If you want to work through these examples, you need the seattle_checkouts.csv file. You can upload this notebook to your Week 7 Lab folder to be able to do this.
+
+[Oct. 24 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct24(blank).ipynb
+
