@@ -57,3 +57,12 @@ If you want to work through these examples, you need the seattle_checkouts.csv f
 
 [Oct. 24 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Oct24(blank).ipynb)
 
+
+# Nov. 7
+
+If you want to work through these examples, you need the seattle_checkouts.csv file. You can upload this notebook to your Week 7 Lab folder to be able to do this.
+
+It also uses a csv file containing more Seattle Public Library data, but that file is too big to upload here. If you want, you can download more Seattle Public Library data at [this link](https://data.seattle.gov/Community/SPL-Checkouts-2018-2022/cz4y-bvp5). (You can filter by e.g. year, then click the export button to download the filtered data.)
+
+[Nov. 7 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Nov7(blank).ipynb)
+
