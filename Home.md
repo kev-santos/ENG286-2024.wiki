@@ -66,3 +66,8 @@ It also uses a csv file containing more Seattle Public Library data, but that fi
 
 [Nov. 7 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Nov7(blank).ipynb)
 
+
+# Nov. 14
+
+[Nov. 14 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Nov14(blank).ipynb)
+
