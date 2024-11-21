@@ -74,4 +74,5 @@ It also uses a csv file containing more Seattle Public Library data, but that fi
 
 # Nov. 21
 
+These examples use a text file containing Song of Myself by Walt Whitman. You can download it here: [Song of Myself](https://github.com/kev-santos/ENG286-2024/blob/main/song_of_myself.txt)
 [Nov. 21 (blank)](https://github.com/kev-santos/ENG286-2024/blob/main/Nov21(blank).ipynb)
