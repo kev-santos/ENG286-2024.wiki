@@ -81,3 +81,5 @@ These examples use a text file containing Song of Myself by Walt Whitman. You ca
 # Nov. 28 — Final Review
 
 [Nov. 28 — Final Review (Blank)](https://github.com/kev-santos/ENG286-2024/blob/main/FinalReview(blank)(1).ipynb)
+
+[Nov. 28 — Final Review (Answers)](https://github.com/kev-santos/ENG286-2024/blob/main/FinalReview(answers).ipynb)
